@@ -1,0 +1,21 @@
+# Raw RECON-SL data (5+ GB) - download from the source, never commit
+data/data/
+data/__MACOSX/
+documentation/
+*.pdf
+!docs/*.pdf
+
+# Python / env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# MLflow local tracking
+mlruns/
+mlartifacts/
+
+# OS / editor
+.DS_Store
+Thumbs.db

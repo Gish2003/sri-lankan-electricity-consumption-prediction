@@ -1,0 +1,18 @@
+paths:
+  raw_dir: data/data
+  processed_csv: data/processed/household_monthly.csv
+  model: models/model.joblib
+  schema: models/feature_schema.json
+  metrics: models/metrics.json
+  figures_dir: reports/figures
+data:
+  target: consumption
+  cap_quantile: 0.999
+split:
+  test_size: 0.2
+  random_state: 42
+  cv_folds: 5
+tuning:
+  n_trials: 40
+mlflow:
+  experiment: recon-sl-monthly-consumption
