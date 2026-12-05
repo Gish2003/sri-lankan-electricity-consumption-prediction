@@ -48,6 +48,11 @@ def build_schema(train_df: pd.DataFrame) -> dict:
             "min": float(s.min()), "max": float(s.max()),
             "median": float(s.median()), "p99": float(s.quantile(0.99)),
         }
+    # typical household: median for numeric features, most frequent value for categorical ones
+    schema["defaults"] = {
+        **{c: schema["numeric"][c]["median"] for c in NUMERIC},
+        **{c: str(train_df[c].mode(dropna=True).iloc[0]) for c in CATEGORICAL},
+    }
     return schema
 
 
