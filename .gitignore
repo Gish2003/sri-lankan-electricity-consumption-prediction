@@ -25,3 +25,9 @@ mlflow.db
 catboost_info/
 *.db
 models/candidates/
+
+# Phase 6-8
+.streamlit/secrets.toml
+.env
+*.zip
+~$*.docx
