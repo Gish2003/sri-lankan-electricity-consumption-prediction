@@ -1,0 +1,77 @@
+{
+  "selected_model": "lightgbm",
+  "selection_rule": "lowest 5-fold grouped CV MAE among tuned models (test set untouched)",
+  "n_train_households": 3238,
+  "n_test_households": 810,
+  "n_test_rows": 19750,
+  "table": [
+    {
+      "model": "Median predictor",
+      "cv_mae": NaN,
+      "test_mae": 66.0441,
+      "test_rmse": 118.9024,
+      "test_r2": -0.0491,
+      "cv_r2": NaN
+    },
+    {
+      "model": "Linear regression (baseline)",
+      "cv_mae": 53.7656,
+      "test_mae": 49.1828,
+      "test_rmse": 85.9906,
+      "test_r2": 0.4513,
+      "cv_r2": -0.0664
+    },
+    {
+      "model": "Decision tree (baseline)",
+      "cv_mae": 57.8366,
+      "test_mae": 56.7443,
+      "test_rmse": 105.6165,
+      "test_r2": 0.1722,
+      "cv_r2": 0.1826
+    },
+    {
+      "model": "LightGBM (tuned)",
+      "cv_mae": 50.2128,
+      "test_mae": 48.4032,
+      "test_rmse": 92.0544,
+      "test_r2": 0.3712,
+      "cv_r2": 0.3291
+    },
+    {
+      "model": "CatBoost (tuned)",
+      "cv_mae": 51.1645,
+      "test_mae": 49.2141,
+      "test_rmse": 92.5178,
+      "test_r2": 0.3648,
+      "cv_r2": 0.3057
+    },
+    {
+      "model": "Voting ensemble (LGBM+CatBoost)",
+      "cv_mae": 50.4475,
+      "test_mae": 48.5673,
+      "test_rmse": 92.1113,
+      "test_r2": 0.3704,
+      "cv_r2": 0.3204
+    }
+  ],
+  "best_params": {
+    "lightgbm": {
+      "objective": "huber",
+      "n_estimators": 400,
+      "learning_rate": 0.02735284790731484,
+      "num_leaves": 8,
+      "min_child_samples": 95,
+      "colsample_bytree": 0.40538169500651855,
+      "subsample": 0.8643770702624716,
+      "reg_lambda": 0.034057794709251625,
+      "cat_smooth": 26.52306475747633
+    },
+    "catboost": {
+      "iterations": 200,
+      "learning_rate": 0.07178575053211997,
+      "depth": 4,
+      "l2_leaf_reg": 19.657534734921565,
+      "random_strength": 1.9080869190370398
+    }
+  }
+}
