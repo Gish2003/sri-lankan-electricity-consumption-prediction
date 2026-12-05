@@ -19,3 +19,8 @@ mlartifacts/
 # OS / editor
 .DS_Store
 Thumbs.db
+
+# Phase 3-4: model tooling
+mlflow.db
+catboost_info/
+*.db
