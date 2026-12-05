@@ -14,6 +14,8 @@ split:
   random_state: 42
   cv_folds: 5
 tuning:
-  n_trials: 40
+  n_trials: 40              # LightGBM
+  n_trials_catboost: 15     # CatBoost is ~25x slower per fit
+  catboost_tune_folds: 3
 mlflow:
   experiment: recon-sl-monthly-consumption

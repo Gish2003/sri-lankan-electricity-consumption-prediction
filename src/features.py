@@ -78,4 +78,12 @@ def to_log_target(y: pd.Series | np.ndarray) -> np.ndarray:
 
 
 def from_log_target(y_log: np.ndarray) -> np.ndarray:
-    return np.clip(np.expm1(np.asarray(y_log, dtype="float64")), 0, None)
+    return np.clip(np.expm1(np.clip(np.asarray(y_log, dtype="float64"), None, 8.0)), 0, None)  # cap ~2,980 kWh
+
+
+def catboost_frame(X: pd.DataFrame) -> pd.DataFrame:
+    """CatBoost wants categorical columns as plain strings (no NaN)."""
+    X = X.copy()
+    for c in CATEGORICAL:
+        X[c] = X[c].astype(object).where(X[c].notna(), "missing").astype(str)
+    return X
