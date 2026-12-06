@@ -11,7 +11,7 @@ Sri Lankan **RECON-SL** dataset (LECO customers). A tuned LightGBM model is serv
 |---|---|
 | **Live app** | https://lanka-electricity-predictor.streamlit.app/ |
 | **Source dataset** | RECON-SL, LIRNEasia / LECO, CC BY 4.0 - DOI [10.21227/n1dk-q860](https://doi.org/10.21227/n1dk-q860) - [IEEE DataPort page](https://ieee-dataport.org/open-access/residential-electricity-consumption-dataset-sri-lanka-recon-sl) |
-| **Published processed dataset** | Kaggle: _link to be added_ (data card: [DATA_CARD.md](DATA_CARD.md)) |
+| **Published processed dataset** | [Kaggle](https://www.kaggle.com/datasets/deepdivas/recon-sl-house-electricity-consumptionprocessed) (data card: [DATA_CARD.md](DATA_CARD.md)) |
 | **Report** | [docs/report.md](docs/report.md) |
 | **Slides outline** | [docs/slides_outline.md](docs/slides_outline.md) |
 

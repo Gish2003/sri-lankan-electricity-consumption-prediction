@@ -3,7 +3,7 @@
 **CM3720 Machine Learning - Continuous Assessment (individual)**
 Student: _name / index number_  ·  Date: December 2026
 
-**Links** - Live app: https://lanka-electricity-predictor.streamlit.app/ · Code: https://github.com/Gish2003/sri-lankan-electricity-consumption-prediction · Published dataset (Kaggle): _link to be added_
+**Links** - Live app: https://lanka-electricity-predictor.streamlit.app/ · Code: https://github.com/Gish2003/sri-lankan-electricity-consumption-prediction · Published dataset (Kaggle): https://www.kaggle.com/datasets/deepdivas/recon-sl-house-electricity-consumptionprocessed
 
 ---
 
@@ -21,7 +21,7 @@ monthly billing data (Oct 2022 - Oct 2024), three survey waves and smart-meter d
 I used the **monthly billing file** (target) and the **Wave-1 household survey** (features). The 5 GB smart-meter data and Waves 2-3 were left out on purpose:
 only about a third of households have smart meters, and static survey features are exactly what a user can type into a form.
 
-The processed table (98,653 household-months × 42 columns, 4,048 households) is documented in the data card (`DATA_CARD.md`) and published on Kaggle (_link_).
+The processed table (98,653 household-months × 42 columns, 4,048 households) is documented in the data card (`DATA_CARD.md`) and published on Kaggle (https://www.kaggle.com/datasets/deepdivas/recon-sl-house-electricity-consumptionprocessed).
 
 ## 3. Data preparation
 - **Target cleaning:** some values contained thousands separators ("1,159"); they were converted to numbers. 590 missing and 2,332 zero readings
